@@ -201,7 +201,7 @@ class MAIFlowConfigurable : SearchableConfigurable {
   "mcpServers": {
     "maiflow": {
       "url": "$endpoint",
-      "headers": { "Authorization": "Bearer mf_live_<paste-token-from-profile>" }
+      "headers": { "Authorization": "Bearer mf_plugin_<paste-token-from-profile>" }
     }
   }
 }"""
@@ -220,7 +220,7 @@ class MAIFlowConfigurable : SearchableConfigurable {
     }
 
     private fun validateToken(token: String) {
-        if (!token.startsWith("mf_live_")) throw ConfigurationException("MAIFlow API tokens must start with mf_live_.")
+        if (!token.startsWith("mf_plugin_")) throw ConfigurationException("MAIFlow API tokens must start with mf_live_.")
     }
 
     private fun errorMessage(error: Throwable): String = when (error) {

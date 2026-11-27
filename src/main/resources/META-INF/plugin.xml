@@ -4,7 +4,7 @@
     <vendor url="https://app.maiflow.org/profile">Conceptual Arts / MAIFlow</vendor>
     <description><![CDATA[
         Manage MAIFlow tasks from a focused IntelliJ Platform tool window. Connect with the same
-        <code>mf_live_…</code> API token used by MAIFlow MCP clients, create and update tasks,
+        <code>mf_plugin_…</code> API token used by MAIFlow MCP clients, create and update tasks,
         filter your workspace, and open full task pages in MAIFlow.<br><br>
         <a href="https://app.maiflow.org/profile">MAIFlow Profile and support</a>
     ]]></description>

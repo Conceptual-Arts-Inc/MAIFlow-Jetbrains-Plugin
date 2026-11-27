@@ -16,7 +16,7 @@ class McpClientTest {
             }
         }
         val client = McpClient(transport)
-        assertEquals("2025-06-18", client.initialize("https://app.maiflow.org/api/mcp", "mf_live_test", "1").protocolVersion)
-        assertTrue(client.capabilities("https://app.maiflow.org/api/mcp", "mf_live_test").allows("GET", "/api/workspace/tasks"))
+        assertEquals("2025-06-18", client.initialize("https://app.maiflow.org/api/mcp", "mf_plugin_test", "1").protocolVersion)
+        assertTrue(client.capabilities("https://app.maiflow.org/api/mcp", "mf_plugin_test").allows("GET", "/api/workspace/tasks"))
     }
 }

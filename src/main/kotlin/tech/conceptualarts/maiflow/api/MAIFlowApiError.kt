@@ -56,7 +56,7 @@ class MAIFlowApiError(
             MAIFlowApiError(null, "MAIFlow returned an unexpected protocol response. Please retry or contact support.", MAIFlowErrorKind.PROTOCOL, canRetryRead = true, cause = cause)
 
         private fun sanitize(value: String?): String = value
-            ?.replace(Regex("mf_live_[A-Za-z0-9_-]+"), "mf_live_[redacted]")
+            ?.replace(Regex("mf_plugin_[A-Za-z0-9_-]+"), "mf_plugin_[redacted]")
             ?.replace(Regex("\\s+"), " ")
             ?.trim()
             ?: ""

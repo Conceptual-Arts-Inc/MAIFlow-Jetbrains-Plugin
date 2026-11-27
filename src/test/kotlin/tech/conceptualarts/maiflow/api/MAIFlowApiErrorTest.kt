@@ -7,7 +7,7 @@ import org.junit.Test
 class MAIFlowApiErrorTest {
     @Test
     fun mapsAccessAndRetryStatuses() {
-        val auth = MAIFlowApiError.fromStatus(401, "token mf_live_super-secret")
+        val auth = MAIFlowApiError.fromStatus(401, "token mf_plugin_super-secret")
         assertEquals(MAIFlowErrorKind.AUTHENTICATION, auth.kind)
         assertEquals("MAIFlow token is invalid, revoked, or missing.", auth.message)
 

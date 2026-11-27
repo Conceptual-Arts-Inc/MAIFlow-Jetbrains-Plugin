@@ -125,7 +125,7 @@ class McpClient(
         takeIf { isJsonPrimitive }?.let { runCatching { it.asLong }.getOrNull() }
 
     private fun protocolError(detail: String, cause: Throwable? = null): MAIFlowApiError {
-        log.warn("MAIFlow protocol error: ${detail.replace(Regex("mf_live_[A-Za-z0-9_-]+"), "mf_live_[redacted]")}")
+        log.warn("MAIFlow protocol error: ${detail.replace(Regex("mf_plugin_[A-Za-z0-9_-]+"), "mf_plugin_[redacted]")}")
         return MAIFlowApiError.protocol(detail, cause)
     }
 }

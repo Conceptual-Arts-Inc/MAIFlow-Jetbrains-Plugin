@@ -174,7 +174,7 @@ class MAIFlowApi {
 
     private fun requireToken(token: String?): String {
         if (token.isNullOrBlank()) throw MAIFlowApiError.configuration("Add your MAIFlow API token in Settings | Tools | MAIFlow.")
-        if (!token.startsWith("mf_live_")) throw MAIFlowApiError.configuration("MAIFlow API tokens must start with mf_live_.")
+        if (!token.startsWith("mf_plugin_")) throw MAIFlowApiError.configuration("MAIFlow API tokens must start with mf_plugin_.")
         return token
     }
 
